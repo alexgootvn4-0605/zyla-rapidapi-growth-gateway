@@ -12,7 +12,7 @@ export const OPENAPI_SPEC = {
   },
   servers: [
     {
-      url: 'https://zyla-rapidapi-growth-gateway.workers.dev',
+      url: 'https://zyla-rapidapi-growth-gateway.alexgootvn4.workers.dev',
       description: 'Cloudflare Workers Production Edge',
     },
     {
