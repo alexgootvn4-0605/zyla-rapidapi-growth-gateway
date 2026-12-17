@@ -1,0 +1,7 @@
+name = "zyla-rapidapi-growth-gateway"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+PUBLIC_DEMO_MODE = "false"
+# Set API_GATEWAY_SECRET via: npx wrangler secret put API_GATEWAY_SECRET

@@ -1,0 +1,14 @@
+{
+  "name": "zyla-rapidapi-growth-gateway",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Edge & Node API Gateway for Zyla API Hub and RapidAPI exposing Google Ads Transparency, Product Hunt, Chrome Web Store, and YouTube Transcript intelligence.",
+  "main": "src/worker.mjs",
+  "scripts": {
+    "dev": "node src/worker.mjs",
+    "test": "node --test test/api.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
